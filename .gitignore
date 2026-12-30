@@ -1,2 +1,4 @@
 .ipynb_checkpoints
-datasets
+data
+results
+saved_summary_model
